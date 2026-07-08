@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&amp;family=Jost:wght@300;400;500;600&amp;display=swap" rel="stylesheet">
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; }
+  a { color: #B4677B; text-decoration: none; }
+  a:hover { color: #9A5266; }
+  ::selection { background: #EBC9BF; color: #4A3B38; }
+</style>
+</helmet>
+
+<div style="font-family: 'Jost', -apple-system, sans-serif; color: #4A3B38; background: #FBF6F0; overflow-x: hidden; position: relative;">
+
+  <!-- ============ HERO ============ -->
+  <section data-screen-label="Hero" style="position: relative; padding: clamp(48px, 7vw, 96px) 6vw; background: linear-gradient(160deg, #FCEEEC 0%, #FBF6F0 60%); overflow: hidden;">
+    <div style="max-width: 1200px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 400px), 1fr)); gap: clamp(40px, 5vw, 72px); align-items: center;">
+
+      <!-- Left: text -->
+      <div style="max-width: 560px;">
+        <div style="display: inline-flex; align-items: center; gap: 12px; padding: 9px 18px; border: 1px solid #E7B9C0; border-radius: 40px; margin-bottom: 30px;">
+          <span style="font-family: 'Jost'; font-weight: 400; letter-spacing: 0.28em; text-transform: uppercase; font-size: 11.5px; color: #F33F6F;">Estética &amp; Beleza · Pelotas/RS</span>
+        </div>
+
+        <h1 style="font-family: 'Cormorant Garamond', serif; font-weight: 500; font-size: clamp(46px, 7vw, 84px); line-height: 0.98; margin: 0 0 10px; color: #F33F6F">Bem Me Quero</h1>
+
+        <p style="font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: clamp(24px, 4.4vw, 40px); line-height: 1.2; margin: 0 0 26px; color: #4A3B38; max-width: 24ch;">Resolvemos o que te incomoda no espelho.</p>
+
+        <p style="font-family: 'Jost'; font-weight: 300; font-size: clamp(16px, 2.2vw, 19px); line-height: 1.6; margin: 0 0 38px; color: #7C6E6A; max-width: 42ch;">Mais de 4 mil mulheres com a autoestima renovada — em um espaço acolhedor, sofisticado e feito para você.</p>
+
+        <a href="https://wa.me/5553991229822?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o%20na%20Bem%20Me%20Quero." target="_blank" rel="noopener" style="display: inline-flex; align-items: center; gap: 12px; color: #FBF6F0; font-family: 'Jost'; font-weight: 500; font-size: 16px; letter-spacing: 0.02em; padding: 18px 34px; border-radius: 40px; box-shadow: 0 14px 34px rgba(243,63,111,0.28); transition: transform .25s ease, box-shadow .25s ease; background-color: #F33F6F" style-hover="transform: translateY(-3px); box-shadow: 0 20px 44px rgba(243,63,111,0.4); color: #FBF6F0;">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38c1.45.79 3.08 1.21 4.79 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.8 14.02c-.24.68-1.42 1.31-1.95 1.35-.5.05-1.14.07-1.84-.11-.42-.13-.97-.31-1.66-.61-2.92-1.26-4.83-4.2-4.98-4.4-.15-.2-1.19-1.58-1.19-3.02 0-1.44.76-2.14 1.03-2.44.27-.29.58-.36.78-.36.19 0 .39 0 .56.01.18.01.42-.07.66.5.24.59.83 2.03.9 2.18.07.15.12.32.02.51-.09.2-.14.32-.28.49-.14.17-.29.38-.42.51-.14.14-.28.29-.12.56.16.27.72 1.19 1.55 1.93 1.06.95 1.96 1.24 2.24 1.38.27.14.43.12.59-.07.16-.2.68-.79.86-1.06.18-.27.36-.22.61-.13.24.09 1.54.73 1.81.86.27.14.45.2.51.31.07.11.07.64-.17 1.32z"></path></svg>
+          Agende sua avaliação
+        </a>
+      </div>
+
+      <!-- Right: arched photo of the two sisters -->
+      <div style="position: relative; justify-self: center; width: 100%; max-width: 460px;">
+        <div style="position: absolute; inset: -18px -18px 0 -18px; border: 1px solid #E7B9C0; border-radius: 230px 230px 16px 16px; pointer-events: none;"></div>
+        <div style="position: relative; width: 100%; aspect-ratio: 4 / 5; border-radius: 230px 230px 16px 16px; overflow: hidden; box-shadow: 0 30px 60px rgba(110,69,80,0.18);">
+          <x-import component-from-global-scope="image-slot" from="./image-slot.js" id="hero-sisters" shape="rect" src="uploads/Captura de tela 2026-07-08 114204.png" placeholder="Foto das duas irmãs" fit="cover" hint-size="100%,100%"></x-import>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ============ TRUST BADGES ============ -->
+  <section data-screen-label="Selos de confiança" style="padding: 46px 6vw; background-color: #6E4550">
+    <div style="max-width: 1120px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 30px 24px;">
+      <sc-for list="{{ badges }}" as="b" hint-placeholder-count="4">
+        <div style="text-align: center; color: #FBF6F0; padding: 0 8px;">
+          <div style="font-family: 'Cormorant Garamond', serif; font-weight: 600; font-size: 40px; line-height: 1; color: #E9C77E; margin-bottom: 8px;">{{ b.big }}</div>
+          <div style="font-family: 'Jost'; font-weight: 300; font-size: 14.5px; letter-spacing: 0.02em; line-height: 1.45; color: #F0DCD8;">{{ b.label }}</div>
+        </div>
+      </sc-for>
+    </div>
+  </section>
+
+  <!-- ============ SOBRE ============ -->
+  <section data-screen-label="Sobre" style="padding: clamp(70px, 10vw, 120px) 6vw; background: #FBF6F0;">
+    <div style="max-width: 1120px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 360px), 1fr)); gap: 56px; align-items: center;">
+      <div>
+        <div style="display: flex; align-items: center; gap: 14px; margin-bottom: 20px;">
+          <span style="height: 1px; width: 40px; background: #C2A05B;"></span>
+          <span style="font-family: 'Jost'; letter-spacing: 0.3em; text-transform: uppercase; font-size: 11.5px; color: #F33F6F">Sobre a clínica</span>
+        </div>
+        <h2 style="font-family: 'Cormorant Garamond', serif; font-weight: 500; font-size: clamp(32px, 5vw, 50px); line-height: 1.08; margin: 0 0 24px; color: #F33F6F">Um reencontro com o seu próprio cuidado</h2>
+        <p style="font-family: 'Jost'; font-weight: 300; font-size: 17px; line-height: 1.75; color: #6B5D59; margin: 0 0 18px; max-width: 52ch;">Para mulheres que, por algum motivo — o trabalho, os filhos, uma doença — deixaram de se cuidar, e hoje desejam retomar o autocuidado. Aqui, cada protocolo começa por escutar você.</p>
+        <p style="font-family: 'Jost'; font-weight: 300; font-size: 17px; line-height: 1.75; color: #6B5D59; margin: 0; max-width: 52ch;">Comandada por duas irmãs há 3 anos, a Bem Me Quero é um espaço pensado para acolher, orientar e devolver a confiança que sempre foi sua.</p>
+
+        <div style="margin-top: 38px; display: grid; grid-template-columns: 1fr; gap: 2px;">
+          <sc-for list="{{ diffs }}" as="d" hint-placeholder-count="5">
+            <div style="display: flex; align-items: flex-start; gap: 14px; padding: 15px 0; border-bottom: 1px solid #EDDDD6;">
+              <span style="flex: none; width: 8px; height: 8px; margin-top: 8px; border-radius: 50%; box-shadow: 0 0 0 4px rgba(194,160,91,0.16); background-color: #6E4550"></span>
+              <div>
+                <div style="font-family: 'Jost'; font-weight: 500; font-size: 16px; color: #4A3B38;">{{ d.title }}</div>
+                <div style="font-family: 'Jost'; font-weight: 300; font-size: 14.5px; line-height: 1.5; color: #8A7A75; margin-top: 2px;">{{ d.text }}</div>
+              </div>
+            </div>
+          </sc-for>
+        </div>
+      </div>
+
+      <div style="position: relative; min-height: 440px; border-radius: 8px; overflow: hidden; box-shadow: 0 30px 60px rgba(110,69,80,0.14);">
+        <x-import component-from-global-scope="image-slot" from="./image-slot.js" id="about-img" shape="rect" placeholder="Foto — as irmãs / atendimento na clínica" fit="cover" hint-size="100%,100%"></x-import>
+        <div style="position: absolute; bottom: 22px; left: 22px; z-index: 3; background: rgba(251,246,240,0.92); backdrop-filter: blur(4px); padding: 14px 20px; border-radius: 6px; pointer-events: none;">
+          <div style="font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 21px; color: #6E4550; line-height: 1.1;">chá · café · biscoito caseiro</div>
+          <div style="font-family: 'Jost'; font-weight: 300; font-size: 12px; letter-spacing: 0.06em; text-transform: uppercase; color: #B4677B; margin-top: 4px;">experiência sensorial</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ TRATAMENTOS ============ -->
+  <section data-screen-label="Tratamentos" style="padding: clamp(70px, 10vw, 120px) 6vw; background: #F5E3DE;">
+    <div style="max-width: 1180px; margin: 0 auto;">
+      <div style="text-align: center; margin-bottom: 52px;">
+        <div style="display: inline-flex; align-items: center; gap: 14px; margin-bottom: 16px;">
+          <span style="height: 1px; width: 40px; background: #C2A05B;"></span>
+          <span style="font-family: 'Jost'; letter-spacing: 0.3em; text-transform: uppercase; font-size: 11.5px; color: #B4677B;">Tratamentos</span>
+          <span style="height: 1px; width: 40px; background: #C2A05B;"></span>
+        </div>
+        <h2 style="font-family: 'Cormorant Garamond', serif; font-weight: 500; font-size: clamp(32px, 5vw, 52px); line-height: 1.05; margin: 0 auto; color: #F33F6F; max-width: 18ch">Protocolos para cada detalhe que você deseja cuidar</h2>
+        <p style="font-family: 'Jost'; font-weight: 300; font-size: 15px; color: #F33F6F; margin: 14px 0 0">Passe o mouse ou toque em um tratamento para saber mais.</p>
+      </div>
+
+      <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); gap: 20px;">
+        <sc-for list="{{ services }}" as="s" hint-placeholder-count="9">
+          <div onMouseEnter="{{ s.onEnter }}" onMouseLeave="{{ s.onLeave }}" onClick="{{ s.onClick }}" style="position: relative; aspect-ratio: 3 / 3.7; border-radius: 8px; overflow: hidden; cursor: pointer; box-shadow: 0 16px 36px rgba(110,69,80,0.16);">
+            <div style="position: absolute; inset: 0; z-index: 0;">
+              <x-import component-from-global-scope="image-slot" from="./image-slot.js" id="{{ s.slotId }}" shape="rect" placeholder="{{ s.placeholder }}" fit="cover" hint-size="100%,100%"></x-import>
+            </div>
+            <div style="position: absolute; inset: 0; z-index: 2; pointer-events: none; background: linear-gradient(to top, rgba(74,59,56,0.92) 0%, rgba(74,59,56,0.55) 34%, rgba(74,59,56,0.08) 62%, rgba(74,59,56,0) 100%);"></div>
+            <div style="position: absolute; left: 0; right: 0; bottom: 0; z-index: 3; padding: 22px 22px 24px; pointer-events: none;">
+              <span style="display: inline-block; font-family: 'Jost'; font-weight: 400; font-size: 10.5px; letter-spacing: 0.24em; text-transform: uppercase; color: #E9C77E; margin-bottom: 8px;">{{ s.tag }}</span>
+              <h3 style="font-family: 'Cormorant Garamond', serif; font-weight: 600; font-size: 27px; line-height: 1.05; margin: 0; color: #FBF6F0;">{{ s.name }}</h3>
+              <div style="{{ s.descStyle }}">
+                <p style="font-family: 'Jost'; font-weight: 300; font-size: 14px; line-height: 1.55; color: #F0E6E2; margin: 10px 0 0;">{{ s.desc }}</p>
+              </div>
+            </div>
+          </div>
+        </sc-for>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ DEPOIMENTOS ============ -->
+  <section data-screen-label="Depoimentos" style="padding: clamp(70px, 10vw, 120px) 6vw; background: #FBF6F0; text-align: center;">
+    <div style="max-width: 1080px; margin: 0 auto;">
+      <div style="font-family: 'Cormorant Garamond', serif; font-weight: 500; font-size: clamp(40px, 7vw, 72px); line-height: 1; color: #F33F6F">+ de 4 mil histórias</div>
+      <p style="font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: clamp(22px, 3.4vw, 32px); color: #F33F6F; margin: 6px 0 54px">de autoestima renovada</p>
+
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); gap: 22px; text-align: left;">
+        <sc-for list="{{ testimonials }}" as="t" hint-placeholder-count="3">
+          <div style="background: #FFFFFF; border: 1px solid #EFE0DA; border-radius: 10px; padding: 32px 30px; box-shadow: 0 12px 30px rgba(110,69,80,0.06);">
+            <div style="font-family: 'Cormorant Garamond', serif; font-size: 52px; line-height: 0.4; color: #E7C6A0; height: 26px;">“</div>
+            <p style="font-family: 'Jost'; font-weight: 300; font-style: italic; font-size: 16.5px; line-height: 1.7; color: #5F524E; margin: 0 0 22px;">{{ t.quote }}</p>
+            <div style="font-family: 'Jost'; font-weight: 500; font-size: 14px; color: #6E4550;">{{ t.name }}</div>
+            <div style="font-family: 'Jost'; font-weight: 300; font-size: 12.5px; letter-spacing: 0.04em; color: #B09A94;">{{ t.detail }}</div>
+          </div>
+        </sc-for>
+      </div>
+      <p style="font-family: 'Jost'; font-weight: 300; font-size: 13px; color: #B09A94; margin-top: 26px;">Espaço reservado para depoimentos reais de clientes.</p>
+    </div>
+  </section>
+
+  <!-- ============ CTA FINAL ============ -->
+  <section data-screen-label="CTA final" style="position: relative; padding: clamp(80px, 11vw, 130px) 6vw; background: #6E4550; text-align: center; overflow: hidden;">
+    <div style="position: absolute; top: -60px; right: -40px; width: 240px; height: 240px; border: 1px solid rgba(233,199,126,0.28); border-radius: 50%; pointer-events: none;"></div>
+    <div style="position: absolute; bottom: -80px; left: -50px; width: 200px; height: 200px; border: 1px solid rgba(233,199,126,0.2); border-radius: 50%; pointer-events: none;"></div>
+    <div style="position: relative; max-width: 720px; margin: 0 auto;">
+      <h2 style="font-family: 'Cormorant Garamond', serif; font-weight: 500; font-size: clamp(34px, 6vw, 60px); line-height: 1.05; color: #FBF6F0; margin: 0 0 20px;">O primeiro passo é uma conversa</h2>
+      <p style="font-family: 'Jost'; font-weight: 300; font-size: 18px; line-height: 1.6; color: #EAD6D1; margin: 0 0 40px;">Agende sua avaliação e descubra um protocolo pensado só para você. Sem pressa, sem julgamento — do seu jeito.</p>
+      <a href="https://wa.me/5553991229822?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o%20na%20Bem%20Me%20Quero." target="_blank" rel="noopener" style="display: inline-flex; align-items: center; gap: 12px; background: #E9C77E; color: #5A3944; font-family: 'Jost'; font-weight: 600; font-size: 16px; padding: 19px 40px; border-radius: 40px; box-shadow: 0 16px 40px rgba(0,0,0,0.25); transition: transform .25s ease;" style-hover="transform: translateY(-3px); color: #5A3944;">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38c1.45.79 3.08 1.21 4.79 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.8 14.02c-.24.68-1.42 1.31-1.95 1.35-.5.05-1.14.07-1.84-.11-.42-.13-.97-.31-1.66-.61-2.92-1.26-4.83-4.2-4.98-4.4-.15-.2-1.19-1.58-1.19-3.02 0-1.44.76-2.14 1.03-2.44.27-.29.58-.36.78-.36.19 0 .39 0 .56.01.18.01.42-.07.66.5.24.59.83 2.03.9 2.18.07.15.12.32.02.51-.09.2-.14.32-.28.49-.14.17-.29.38-.42.51-.14.14-.28.29-.12.56.16.27.72 1.19 1.55 1.93 1.06.95 1.96 1.24 2.24 1.38.27.14.43.12.59-.07.16-.2.68-.79.86-1.06.18-.27.36-.22.61-.13.24.09 1.54.73 1.81.86.27.14.45.2.51.31.07.11.07.64-.17 1.32z"></path></svg>
+        Falar no WhatsApp
+      </a>
+    </div>
+  </section>
+
+  <!-- ============ RODAPÉ ============ -->
+  <footer data-screen-label="Rodapé" style="background: #4A3B38; color: #EAD6D1; padding: 64px 6vw 40px;">
+    <div style="max-width: 1120px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 40px;">
+      <div>
+        <div style="font-family: 'Cormorant Garamond', serif; font-weight: 500; font-size: 32px; color: #FBF6F0; line-height: 1;">Bem Me Quero</div>
+        <div style="font-family: 'Jost'; font-weight: 300; letter-spacing: 0.22em; text-transform: uppercase; font-size: 11px; color: #E9C77E; margin-top: 6px;">Estética &amp; Beleza</div>
+        <p style="font-family: 'Jost'; font-weight: 300; font-size: 14px; line-height: 1.7; color: #C9B4AE; margin: 20px 0 0; max-width: 30ch;">Autocuidado com acolhimento, em Pelotas/RS. Comandada por duas irmãs.</p>
+      </div>
+      <div>
+        <div style="font-family: 'Jost'; font-weight: 500; letter-spacing: 0.16em; text-transform: uppercase; font-size: 12px; color: #E9C77E; margin-bottom: 16px;">Onde estamos</div>
+        <p style="font-family: 'Jost'; font-weight: 300; font-size: 14px; line-height: 1.7; color: #C9B4AE; margin: 0;">Rua João Jacob Bainy, 835<br>Sala 703 · Bairro Quartier<br>Pelotas/RS · CEP 96065-340</p>
+      </div>
+      <div>
+        <div style="font-family: 'Jost'; font-weight: 500; letter-spacing: 0.16em; text-transform: uppercase; font-size: 12px; color: #E9C77E; margin-bottom: 16px;">Contato</div>
+        <div style="display: flex; flex-direction: column; gap: 12px;">
+          <a href="https://wa.me/5553991229822" target="_blank" rel="noopener" style="font-family: 'Jost'; font-weight: 300; font-size: 14px; color: #EAD6D1; display: inline-flex; align-items: center; gap: 9px;" style-hover="color: #FBF6F0;">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38c1.45.79 3.08 1.21 4.79 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.8 14.02c-.24.68-1.42 1.31-1.95 1.35-.5.05-1.14.07-1.84-.11-.42-.13-.97-.31-1.66-.61-2.92-1.26-4.83-4.2-4.98-4.4-.15-.2-1.19-1.58-1.19-3.02 0-1.44.76-2.14 1.03-2.44.27-.29.58-.36.78-.36.19 0 .39 0 .56.01.18.01.42-.07.66.5.24.59.83 2.03.9 2.18.07.15.12.32.02.51-.09.2-.14.32-.28.49-.14.17-.29.38-.42.51-.14.14-.28.29-.12.56.16.27.72 1.19 1.55 1.93 1.06.95 1.96 1.24 2.24 1.38.27.14.43.12.59-.07.16-.2.68-.79.86-1.06.18-.27.36-.22.61-.13.24.09 1.54.73 1.81.86.27.14.45.2.51.31.07.11.07.64-.17 1.32z"></path></svg>
+            +55 53 99122-9822</a>
+          <a href="https://instagram.com/clinicaesteticabemmequero" target="_blank" rel="noopener" style="font-family: 'Jost'; font-weight: 300; font-size: 14px; color: #EAD6D1; display: inline-flex; align-items: center; gap: 9px;" style-hover="color: #FBF6F0;">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.16c3.2 0 3.58.01 4.85.07 1.17.05 1.8.25 2.23.41.56.22.96.48 1.38.9.42.42.68.82.9 1.38.16.42.36 1.06.41 2.23.06 1.27.07 1.65.07 4.85s-.01 3.58-.07 4.85c-.05 1.17-.25 1.8-.41 2.23-.22.56-.48.96-.9 1.38-.42.42-.82.68-1.38.9-.42.16-1.06.36-2.23.41-1.27.06-1.65.07-4.85.07s-3.58-.01-4.85-.07c-1.17-.05-1.8-.25-2.23-.41-.56-.22-.96-.48-1.38-.9-.42-.42-.68-.82-.9-1.38-.16-.42-.36-1.06-.41-2.23C2.17 15.58 2.16 15.2 2.16 12s.01-3.58.07-4.85c.05-1.17.25-1.8.41-2.23.22-.56.48-.96.9-1.38.42-.42.82-.68 1.38-.9.42-.16 1.06-.36 2.23-.41C8.42 2.17 8.8 2.16 12 2.16zm0 1.62c-3.15 0-3.52.01-4.76.07-.72.03-1.11.15-1.37.25-.34.13-.59.29-.85.55-.26.26-.42.51-.55.85-.1.26-.22.65-.25 1.37-.06 1.24-.07 1.61-.07 4.76s.01 3.52.07 4.76c.03.72.15 1.11.25 1.37.13.34.29.59.55.85.26.26.51.42.85.55.26.1.65.22 1.37.25 1.24.06 1.61.07 4.76.07s3.52-.01 4.76-.07c.72-.03 1.11-.15 1.37-.25.34-.13.59-.29.85-.55.26-.26.42-.51.55-.85.1-.26.22-.65.25-1.37.06-1.24.07-1.61.07-4.76s-.01-3.52-.07-4.76c-.03-.72-.15-1.11-.25-1.37-.13-.34-.29-.59-.55-.85-.26-.26-.51-.42-.85-.55-.26-.1-.65-.22-1.37-.25-1.24-.06-1.61-.07-4.76-.07zM12 6.87A5.13 5.13 0 1 0 12 17.13 5.13 5.13 0 0 0 12 6.87zm0 8.46A3.33 3.33 0 1 1 12 8.67a3.33 3.33 0 0 1 0 6.66zm5.34-8.66a1.2 1.2 0 1 1-2.4 0 1.2 1.2 0 0 1 2.4 0z"></path></svg>
+            @clinicaesteticabemmequero</a>
+        </div>
+      </div>
+      <div>
+        <div style="font-family: 'Jost'; font-weight: 500; letter-spacing: 0.16em; text-transform: uppercase; font-size: 12px; color: #E9C77E; margin-bottom: 16px;">Atendimento</div>
+        <p style="font-family: 'Jost'; font-weight: 300; font-size: 14px; line-height: 1.7; color: #C9B4AE; margin: 0;">Seg — Sex · [horário a confirmar]<br>Sábado · [horário a confirmar]<br><span style="font-size: 12px; color: #A6928C;">Atendimento com hora marcada</span></p>
+      </div>
+    </div>
+    <div style="max-width: 1120px; margin: 44px auto 0; padding-top: 22px; border-top: 1px solid rgba(233,214,209,0.16); display: flex; flex-wrap: wrap; gap: 8px 20px; justify-content: space-between; font-family: 'Jost'; font-weight: 300; font-size: 12.5px; color: #A6928C;">
+      <span>© 2026 Bem Me Quero — Estética &amp; Beleza</span>
+      <span>Pelotas · Rio Grande do Sul</span>
+    </div>
+  </footer>
+
+  <!-- ============ WHATSAPP FLUTUANTE ============ -->
+  <a href="https://wa.me/5553991229822?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o%20na%20Bem%20Me%20Quero." target="_blank" rel="noopener" aria-label="Fale no WhatsApp" style="position: fixed; right: 22px; bottom: 22px; z-index: 999; width: 58px; height: 58px; border-radius: 50%; background: #25D366; color: #fff; display: flex; align-items: center; justify-content: center; box-shadow: 0 10px 26px rgba(37,211,102,0.44); transition: transform .25s ease; color: #fff;" style-hover="transform: scale(1.08); color: #fff;">
+    <svg width="30" height="30" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38c1.45.79 3.08 1.21 4.79 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.8 14.02c-.24.68-1.42 1.31-1.95 1.35-.5.05-1.14.07-1.84-.11-.42-.13-.97-.31-1.66-.61-2.92-1.26-4.83-4.2-4.98-4.4-.15-.2-1.19-1.58-1.19-3.02 0-1.44.76-2.14 1.03-2.44.27-.29.58-.36.78-.36.19 0 .39 0 .56.01.18.01.42-.07.66.5.24.59.83 2.03.9 2.18.07.15.12.32.02.51-.09.2-.14.32-.28.49-.14.17-.29.38-.42.51-.14.14-.28.29-.12.56.16.27.72 1.19 1.55 1.93 1.06.95 1.96 1.24 2.24 1.38.27.14.43.12.59-.07.16-.2.68-.79.86-1.06.18-.27.36-.22.61-.13.24.09 1.54.73 1.81.86.27.14.45.2.51.31.07.11.07.64-.17 1.32z"></path></svg>
+  </a>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script>
+class Component extends DCLogic {
+  state = { active: null };
+
+  renderVals() {
+    const active = this.state.active;
+
+    const badges = [
+      { big: "+4 mil", label: "mulheres atendidas" },
+      { big: "3 anos", label: "de história e cuidado" },
+      { big: "Quartier", label: "nosso bairro em Pelotas" },
+      { big: "100%", label: "protocolo personalizado" },
+    ];
+
+    const diffs = [
+      { title: "Escuta e orientação profissional", text: "Entendemos o que te incomoda antes de indicar qualquer procedimento." },
+      { title: "Protocolo personalizado", text: "Nada de pacote pronto — cada plano é montado para a sua pele e o seu momento." },
+      { title: "Experiência sensorial", text: "Chá, café e biscoito caseiro para que cada visita seja um respiro." },
+      { title: "Presente de aniversário", text: "Um mimo especial para você no seu mês." },
+      { title: "Grupo VIP", text: "Ofertas exclusivas e novidades em primeira mão." },
+    ];
+
+    const rawServices = [
+      { tag: "Olhar", name: "Sobrancelhas", desc: "Design e micropigmentação para um olhar marcante e natural.", placeholder: "Foto — design de sobrancelhas" },
+      { tag: "Lábios", name: "Lábios", desc: "Revita Lips e Pump Lips: hidratação profunda e volume harmônico.", placeholder: "Foto — tratamento labial" },
+      { tag: "Facial", name: "Rejuvenescimento", desc: "Suavização de rugas e linhas de expressão com protocolos avançados.", placeholder: "Foto — rejuvenescimento facial" },
+      { tag: "Pele", name: "Manchas", desc: "Tratamentos para uniformizar o tom e devolver o viço à pele.", placeholder: "Foto — tratamento de manchas" },
+      { tag: "Pele", name: "Limpeza de pele", desc: "Higienização profunda que renova e desobstrui os poros.", placeholder: "Foto — limpeza de pele" },
+      { tag: "Contorno", name: "Lipo de papada", desc: "Redução de gordura localizada para um contorno facial definido.", placeholder: "Foto — contorno facial" },
+      { tag: "Corpo", name: "Refina corpo", desc: "Protocolos corporais para firmeza, contorno e bem-estar.", placeholder: "Foto — tratamento corporal" },
+      { tag: "Pernas", name: "Microvasos · PEIM", desc: "Tratamento de vasinhos nas pernas com a técnica PEIM.", placeholder: "Foto — tratamento de pernas" },
+      { tag: "Capilar", name: "Capilar & Barba", desc: "Cuidados capilares e de barba com acabamento impecável.", placeholder: "Foto — cuidado capilar / barba" },
+    ];
+
+    const services = rawServices.map((s, i) => {
+      const open = active === i;
+      return {
+        ...s,
+        slotId: "svc-" + i,
+        descStyle: [
+          "overflow: hidden",
+          "transition: max-height .4s ease, opacity .35s ease",
+          "max-height: " + (open ? "160px" : "0px"),
+          "opacity: " + (open ? "1" : "0"),
+        ].join("; "),
+        onEnter: () => this.setState({ active: i }),
+        onLeave: () => this.setState({ active: null }),
+        onClick: () => this.setState({ active: active === i ? null : i }),
+      };
+    });
+
+    const testimonials = [
+      { quote: "Voltei a me olhar no espelho e gostar do que vejo. Fui acolhida do primeiro contato ao resultado.", name: "Depoimento real", detail: "espaço reservado" },
+      { quote: "Me senti cuidada de verdade — cada detalhe pensado, do café ao protocolo montado só pra mim.", name: "Depoimento real", detail: "espaço reservado" },
+      { quote: "Três anos depois ainda é o meu momento favorito da semana. Recomendo de olhos fechados.", name: "Depoimento real", detail: "espaço reservado" },
+    ];
+
+    return { badges, diffs, services, testimonials };
+  }
+}
+</script>
+</body>
+</html>
